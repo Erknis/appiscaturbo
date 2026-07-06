@@ -1,0 +1,19 @@
+{
+  "name": "Isca Turbo Brasil",
+  "short_name": "Isca Turbo",
+  "description": "Guia PWA de peixes, regiões e iscas caseiras de água doce do Brasil.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050e16",
+  "theme_color": "#050e16",
+  "icons": [
+    {
+      "src": "/brand/isca-turbo-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
